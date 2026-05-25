@@ -1,0 +1,56 @@
+# ---------- OS / Editors ----------
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ---------- Env / secrets ----------
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ---------- Node ----------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------- Frontend (Vite/React) ----------
+frontend/dist/
+frontend/.vite/
+frontend/node_modules/
+
+# ---------- Java / Maven ----------
+backend/target/
+backend/.mvn/
+backend/apache-maven-*/
+backend/maven.zip
+backend/er
+backend/error.log
+*.class
+*.jar
+*.war
+hs_err_pid*.log
+
+# Keep Maven wrapper if you add one later
+!backend/.mvn/wrapper/maven-wrapper.jar
+
+# ---------- Logs ----------
+*.log
+logs/
+
+# ---------- Build outputs ----------
+dist/
+build/
+out/
+
+# ---------- Misc test/utility files ----------
+test-*.js
+fix-network-error.js
+reset-mock-data.js
